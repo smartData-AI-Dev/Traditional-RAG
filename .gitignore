@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local configuration and persisted vector DB
+.env
+data/chroma_db/
+.pytest_cache/
+
+# Large sample PDFs
+data/pdf/*.pdf
